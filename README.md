@@ -1,6 +1,6 @@
-# One Sentence That Makes a Stranger Smile
+# one-sentence-stranger-smile-20261208
 
-One sentence (max 280 characters) that would make a complete stranger smile.
+One sentence that makes a stranger smile.
 
 Bounty: https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083
 
