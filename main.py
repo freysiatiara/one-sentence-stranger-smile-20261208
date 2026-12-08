@@ -1,15 +1,20 @@
-"""One sentence that makes a stranger smile.
+"""One sentence that makes a stranger smile (v2).
 
 Writes the entry sentence to /output/entry.txt (or the path given by
 ENTRY_OUTPUT / OUTPUT_DIR / MAKEFUN_OUTPUT_DIR). Stdlib only.
+
+v2 entry (Wave Maximization 4, 8 Dec 2026): picked over v1 ("The Last
+Croissant", R1 #806/2004) by pairwise 5/5 vs v1 plus a multi-model
+panel verdict (crowllm nemotron: C>A>B>D). Direct, warm compliment
+about the stranger's laugh; no named vendor, no gift mechanism.
 """
 
 import os
 
 ENTRY = (
-    "The old man at the corner bakery saves the last croissant for "
-    "whoever looks like they need a win, and today, my friend, that "
-    "is unmistakably you."
+    "I have never met you before, but you have the kind of laugh "
+    "that could talk a rainy day into reconsidering, and it is "
+    "already working on me."
 )
 
 
